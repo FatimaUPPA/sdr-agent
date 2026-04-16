@@ -1,0 +1,9 @@
+.env
+.venv/
+config/gmail_token.json
+config/credentials.json
+emails_sent/
+memory/sdr_memory.db
+__pycache__/
+*.pyc
+*.pyo
