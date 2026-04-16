@@ -6,4 +6,3 @@ emails_sent/
 memory/sdr_memory.db
 __pycache__/
 *.pyc
-*.pyo
